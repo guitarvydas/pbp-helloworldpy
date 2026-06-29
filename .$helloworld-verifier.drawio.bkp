@@ -1,0 +1,71 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.1 Chrome/142.0.7444.265 Electron/39.8.0 Safari/537.36" version="29.6.1">
+  <diagram name="hw" id="s-wtRNaD_4ApMElCmgyc">
+    <mxGraphModel dx="1106" dy="705" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="k0G0JSf_zi7p-G7ahHhm-3" edge="1" parent="1" source="k0G0JSf_zi7p-G7ahHhm-7" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" target="k0G0JSf_zi7p-G7ahHhm-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="188" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k0G0JSf_zi7p-G7ahHhm-4" connectable="0" parent="k0G0JSf_zi7p-G7ahHhm-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" value="mev.port == &quot;&quot; &amp;amp;&amp;amp;&lt;div&gt;mev.datum.v == &quot;Hello&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.3147" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k0G0JSf_zi7p-G7ahHhm-14" edge="1" parent="1" source="k0G0JSf_zi7p-G7ahHhm-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="k0G0JSf_zi7p-G7ahHhm-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="290" />
+              <mxPoint x="720" y="290" />
+              <mxPoint x="720" y="160" />
+            </Array>
+            <mxPoint x="680" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k0G0JSf_zi7p-G7ahHhm-15" connectable="0" parent="k0G0JSf_zi7p-G7ahHhm-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="mev.port == &quot;&quot; &amp;amp;&amp;amp;&lt;div&gt;mev.datum.v != &quot;Hello&quot;&lt;/div&gt;&lt;div&gt;{zd.send (eh, &quot;&quot;, &quot;ERROR&quot;)}&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.6222" y="-1" as="geometry">
+            <mxPoint x="101" y="-48" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k0G0JSf_zi7p-G7ahHhm-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=none;" value="idle" vertex="1">
+          <mxGeometry height="80" width="120" x="560" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="k0G0JSf_zi7p-G7ahHhm-16" edge="1" parent="1" source="k0G0JSf_zi7p-G7ahHhm-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="k0G0JSf_zi7p-G7ahHhm-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="320" />
+              <mxPoint x="380" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k0G0JSf_zi7p-G7ahHhm-17" connectable="0" parent="k0G0JSf_zi7p-G7ahHhm-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" value="mev.port == &quot;&quot; &amp;amp;&amp;amp;&lt;div&gt;mev.datum.v == &quot;World&quot;&lt;/div&gt;&lt;div&gt;{zd.send (eh, &quot;&quot;, &quot;OK&quot;)}&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.15" y="-4" as="geometry">
+            <mxPoint x="-20" y="76" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k0G0JSf_zi7p-G7ahHhm-18" edge="1" parent="1" source="k0G0JSf_zi7p-G7ahHhm-10" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="k0G0JSf_zi7p-G7ahHhm-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="870" y="320" />
+              <mxPoint x="870" y="160" />
+            </Array>
+            <mxPoint x="660" y="340" as="sourcePoint" />
+            <mxPoint x="780" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k0G0JSf_zi7p-G7ahHhm-19" connectable="0" parent="k0G0JSf_zi7p-G7ahHhm-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;" value="mev.port == &quot;&quot; &amp;amp;&amp;amp;&lt;div&gt;mev.datum.v != &quot;World&quot;&lt;/div&gt;&lt;div&gt;{zd.send (eh, &quot;&quot;, &quot;ERROR&quot;)}&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.224" y="14" as="geometry">
+            <mxPoint x="34" y="-36" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k0G0JSf_zi7p-G7ahHhm-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=none;" value="&lt;div style=&quot;font-size: 12px;&quot;&gt;wait for World&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="440" y="280" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

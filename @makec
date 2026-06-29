@@ -1,4 +1,5 @@
 #!/bin/bash
+echo '@makec'
 
 ######### commands specific to this project #############
 # env vars that may be used in this script:

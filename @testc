@@ -1,1 +1,11 @@
-# empty
+#!/bin/bash
+echo '@testc'
+
+tester_sm="helloworld-verifier"
+sm_tool=${HOME}/projects/pbp-sm
+# create python code from state machine diagram "helloworld-verifier.drawio"
+${sm_tool}/@make ${sm_tool} "${tester_sm}" $(pwd)
+
+# das2json ${TARGET}.drawio
+# python main.py "${CALLERPATH}/${TARGET}".drawio test_jig ${TARGET}.drawio.json
+# rm ${TARGET}.drawio.json
